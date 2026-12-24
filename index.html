@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Nametag Generator</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <aside class="controls">
+      <h1>Nametag generator</h1>
+      <form id="form" autocomplete="off"></form>
+    </aside>
+    <main>
+      <div class="stage">
+        <div id="preview" class="preview" role="img" aria-label="3D preview of the tag"></div>
+        <p id="status" class="status" role="status">Loading…</p>
+      </div>
+      <footer class="result">
+        <div>
+          <p id="size" class="size"></p>
+          <p class="scale">Grid squares are 10 mm.</p>
+        </div>
+        <button id="download" type="button" disabled>Download STL</button>
+        <ul id="warnings" class="warnings" aria-live="polite"></ul>
+      </footer>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
